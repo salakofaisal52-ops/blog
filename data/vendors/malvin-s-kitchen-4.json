@@ -1,0 +1,19 @@
+{
+  "id": "malvin-s-kitchen-4",
+  "shopName": "Malvin's kitchen",
+  "whatsappNumber": "08081840722",
+  "deliveryChoice": "Both Delivery and Pickup",
+  "deliveryAreas": [],
+  "pickupAddress": "",
+  "openingHours": "Mon-Sat, 9am-7pm",
+  "menu": [],
+  "accountNumber": "Palmpay, 8123547273, Anas Musa",
+  "botEnabled": false,
+  "connected": false,
+  "passwordHash": "9909a743820f6f97d1e261db70a3d96f3da972e82d7e85bd67ee46f792e43c0d",
+  "passwordExpiresAt": 1797942004052,
+  "passwordSentAt": 1797941404052,
+  "sessions": {},
+  "orders": [],
+  "blocked": false
+}

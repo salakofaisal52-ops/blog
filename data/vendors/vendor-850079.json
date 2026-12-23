@@ -1,0 +1,35 @@
+{
+  "id": "vendor-850079",
+  "shopName": "Malvin's kitchen",
+  "whatsappNumber": "2348121850079",
+  "countryCode": "+234",
+  "localNumber": "8121850079",
+  "deliveryChoice": "Both Delivery and Pickup",
+  "deliveryAreas": [],
+  "pickupAddress": "",
+  "openingHours": "9am-5pm",
+  "welcomeMessage": "Hello! Welcome to Malvin's kitchen",
+  "location": "",
+  "menu": [
+    {
+      "name": "Chicken & Fried rice",
+      "price": 0,
+      "description": ""
+    }
+  ],
+  "bankName": "Palmpay",
+  "accountNumber": "8123547273",
+  "accountName": "Anas Musa",
+  "bankSkipped": false,
+  "botEnabled": true,
+  "connected": false,
+  "pairingCode": "FSVZ-CTZ8",
+  "pairingCreatedAt": 1797978625914,
+  "authPasswordHash": "8d969eef6ecad3c29a3a629280e686cf0c3f5d5a86aff3ca12020c923adc6c92",
+  "authToken": "47dc51055b46eef5ac03f6d0f792f55170b500d2bf336238",
+  "resetCodeHash": "7267c4e7906ebf931371315f416e9f24dec2b66fb5ccf85747b488df6a4d7cc4",
+  "resetExpiresAt": 1797981245520,
+  "blocked": false,
+  "sessions": {},
+  "orders": []
+}

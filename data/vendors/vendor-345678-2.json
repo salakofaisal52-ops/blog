@@ -1,0 +1,34 @@
+{
+  "id": "vendor-345678-2",
+  "shopName": "Test Shop",
+  "whatsappNumber": "2348012345678",
+  "countryCode": "+234",
+  "localNumber": "8012345678",
+  "deliveryChoice": "Both Delivery and Pickup",
+  "deliveryAreas": [],
+  "pickupAddress": "",
+  "openingHours": "9-5",
+  "welcomeMessage": "",
+  "location": "Lagos",
+  "menu": [
+    {
+      "price": 2000,
+      "name": "Rice"
+    }
+  ],
+  "bankName": "Test Bank",
+  "accountNumber": "1234567890",
+  "accountName": "Test",
+  "bankSkipped": false,
+  "botEnabled": true,
+  "connected": false,
+  "pairingCode": "GVNTFC2B",
+  "pairingCreatedAt": 1798016912505,
+  "authPasswordHash": "5b11618c2e44027877d0cd0921ed166b9f176f50587fc91e7534dd2946db77d6",
+  "authToken": "78299e2295db56885446c89de096a63b12102b2d2cfb0cd3",
+  "resetCodeHash": null,
+  "resetExpiresAt": null,
+  "blocked": false,
+  "sessions": {},
+  "orders": []
+}
