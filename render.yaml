@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: auto-ra
+    runtime: node
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: META_PHONE_NUMBER_ID
+        value: "1519014737960736"
+      - key: META_WEBHOOK_VERIFY_TOKEN
+        sync: false
+      - key: META_WHATSAPP_TOKEN
+        sync: false
